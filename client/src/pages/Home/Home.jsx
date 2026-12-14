@@ -12,7 +12,8 @@ import {
   getOtherUsersThunk,
 } from "../../store/slice/user/user.thunk";
 
-const SOCKET_URL = "http://localhost:5000";
+const SOCKET_URL =
+  import.meta.env.VITE_SOCKET_URL || "http://localhost:5000";
 
 const Home = () => {
   const dispatch = useDispatch();
