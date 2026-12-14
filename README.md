@@ -2,8 +2,6 @@
 
 **YapHub** is a modern, full-stack real-time chat application built using the MERN stack. It allows users to connect, communicate, and exchange messages instantly through a clean and interactive interface.
 
-🔗 **Live Demo:** [YapHub](https://yap-hub-a-realtime-chat-app.vercel.app)
-
 ---
 
 ## 🚀 Features
